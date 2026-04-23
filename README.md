@@ -1,0 +1,2 @@
+# Blockchain-Based-Identity-Verification-System-using-Java
+This project proposes a Blockchain-Based Identity Verification System developed using Java, where identity records securely stored and verified through blockchain technology. The decentralized ledger ensures transparency, immutability, and tamper resistance. Users can verify identity credentials without exposing unnecessary personal information.
